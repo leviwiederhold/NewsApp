@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Islam\\Spring 2025\\Mobile Devices Programming\\M8\\NewsApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{15319A8E-5039-4208-BF5D-326FAD07FA3F}|NewsApp\\NewsApp.csproj|c:\\islam\\spring 2025\\mobile devices programming\\m8\\newsapp\\newsapp\\pages\\newshomepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15319A8E-5039-4208-BF5D-326FAD07FA3F}|NewsApp\\NewsApp.csproj|solutionrelative:newsapp\\pages\\newshomepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15319A8E-5039-4208-BF5D-326FAD07FA3F}|NewsApp\\NewsApp.csproj|c:\\islam\\spring 2025\\mobile devices programming\\m8\\newsapp\\newsapp\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15319A8E-5039-4208-BF5D-326FAD07FA3F}|NewsApp\\NewsApp.csproj|solutionrelative:newsapp\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15319A8E-5039-4208-BF5D-326FAD07FA3F}|NewsApp\\NewsApp.csproj|c:\\islam\\spring 2025\\mobile devices programming\\m8\\newsapp\\newsapp\\pages\\newshomepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{15319A8E-5039-4208-BF5D-326FAD07FA3F}|NewsApp\\NewsApp.csproj|solutionrelative:newsapp\\pages\\newshomepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15319A8E-5039-4208-BF5D-326FAD07FA3F}|NewsApp\\NewsApp.csproj|c:\\islam\\spring 2025\\mobile devices programming\\m8\\newsapp\\newsapp\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15319A8E-5039-4208-BF5D-326FAD07FA3F}|NewsApp\\NewsApp.csproj|solutionrelative:newsapp\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15319A8E-5039-4208-BF5D-326FAD07FA3F}|NewsApp\\NewsApp.csproj|c:\\islam\\spring 2025\\mobile devices programming\\m8\\newsapp\\newsapp\\models\\root.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15319A8E-5039-4208-BF5D-326FAD07FA3F}|NewsApp\\NewsApp.csproj|solutionrelative:newsapp\\models\\root.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15319A8E-5039-4208-BF5D-326FAD07FA3F}|NewsApp\\NewsApp.csproj|c:\\islam\\spring 2025\\mobile devices programming\\m8\\newsapp\\newsapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15319A8E-5039-4208-BF5D-326FAD07FA3F}|NewsApp\\NewsApp.csproj|solutionrelative:newsapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15319A8E-5039-4208-BF5D-326FAD07FA3F}|NewsApp\\NewsApp.csproj|c:\\islam\\spring 2025\\mobile devices programming\\m8\\newsapp\\newsapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{15319A8E-5039-4208-BF5D-326FAD07FA3F}|NewsApp\\NewsApp.csproj|solutionrelative:newsapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Islam\\Spring 2025\\Mobile Devices Programming\\M8\\NewsApp\\NewsApp\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "NewsApp\\Models\\Category.cs",
+              "ToolTip": "C:\\Islam\\Spring 2025\\Mobile Devices Programming\\M8\\NewsApp\\NewsApp\\Models\\Category.cs",
+              "RelativeToolTip": "NewsApp\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T02:52:33.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NewsHomePage.xaml.cs",
+              "DocumentMoniker": "C:\\Islam\\Spring 2025\\Mobile Devices Programming\\M8\\NewsApp\\NewsApp\\Pages\\NewsHomePage.xaml.cs",
+              "RelativeDocumentMoniker": "NewsApp\\Pages\\NewsHomePage.xaml.cs",
+              "ToolTip": "C:\\Islam\\Spring 2025\\Mobile Devices Programming\\M8\\NewsApp\\NewsApp\\Pages\\NewsHomePage.xaml.cs",
+              "RelativeToolTip": "NewsApp\\Pages\\NewsHomePage.xaml.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAAB0AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T02:19:50.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApiService.cs",
+              "DocumentMoniker": "C:\\Islam\\Spring 2025\\Mobile Devices Programming\\M8\\NewsApp\\NewsApp\\Services\\ApiService.cs",
+              "RelativeDocumentMoniker": "NewsApp\\Services\\ApiService.cs",
+              "ToolTip": "C:\\Islam\\Spring 2025\\Mobile Devices Programming\\M8\\NewsApp\\NewsApp\\Services\\ApiService.cs",
+              "RelativeToolTip": "NewsApp\\Services\\ApiService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T02:12:25.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Root.cs",
+              "DocumentMoniker": "C:\\Islam\\Spring 2025\\Mobile Devices Programming\\M8\\NewsApp\\NewsApp\\Models\\Root.cs",
+              "RelativeDocumentMoniker": "NewsApp\\Models\\Root.cs",
+              "ToolTip": "C:\\Islam\\Spring 2025\\Mobile Devices Programming\\M8\\NewsApp\\NewsApp\\Models\\Root.cs",
+              "RelativeToolTip": "NewsApp\\Models\\Root.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-03T15:03:49.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Islam\\Spring 2025\\Mobile Devices Programming\\M8\\NewsApp\\NewsApp\\App.xaml.cs",
+              "RelativeDocumentMoniker": "NewsApp\\App.xaml.cs",
+              "ToolTip": "C:\\Islam\\Spring 2025\\Mobile Devices Programming\\M8\\NewsApp\\NewsApp\\App.xaml.cs",
+              "RelativeToolTip": "NewsApp\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-03T14:35:17.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Islam\\Spring 2025\\Mobile Devices Programming\\M8\\NewsApp\\NewsApp\\App.xaml",
+              "RelativeDocumentMoniker": "NewsApp\\App.xaml",
+              "ToolTip": "C:\\Islam\\Spring 2025\\Mobile Devices Programming\\M8\\NewsApp\\NewsApp\\App.xaml",
+              "RelativeToolTip": "NewsApp\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-03-03T14:35:14.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NewsHomePage.xaml",
+              "DocumentMoniker": "C:\\Islam\\Spring 2025\\Mobile Devices Programming\\M8\\NewsApp\\NewsApp\\Pages\\NewsHomePage.xaml",
+              "RelativeDocumentMoniker": "NewsApp\\Pages\\NewsHomePage.xaml",
+              "ToolTip": "C:\\Islam\\Spring 2025\\Mobile Devices Programming\\M8\\NewsApp\\NewsApp\\Pages\\NewsHomePage.xaml",
+              "RelativeToolTip": "NewsApp\\Pages\\NewsHomePage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-03-03T14:34:51.953Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

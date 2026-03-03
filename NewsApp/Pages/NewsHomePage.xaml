@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="NewsApp.Pages.NewsHomePage"
+             Title="NewsHomePage">
+    <Grid RowDefinitions="Auto, *">
+        <Label Grid.Row="0"
+               Text="News Pilot"
+               FontSize="Title"
+               FontAttributes="Bold"
+               HorizontalOptions="Center"
+               VerticalOptions="Center"
+               Padding="20"/>
+        <CollectionView Grid.Row="1"
+                        Margin="10"
+                        x:Name="CvCategories"
+                        SelectionMode="Single"
+                        SelectionChanged="CvCategories_SelectionChanged">
+            <CollectionView.ItemsLayout>
+                <LinearItemsLayout Orientation="Vertical" ItemSpacing="12"/>
+            </CollectionView.ItemsLayout>
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Border Padding="10">
+                        <Grid ColumnDefinitions="70,*" ColumnSpacing="12">
+                            <Image Grid.Column="0" HeightRequest="55" Aspect="AspectFit" Source="{Binding ImageUrl}"/>
+                            <Label Grid.Column="1" FontSize="Medium" VerticalOptions="Center" Text="{Binding Name}"/>
+                        </Grid>
+                    </Border>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </Grid>
+</ContentPage>

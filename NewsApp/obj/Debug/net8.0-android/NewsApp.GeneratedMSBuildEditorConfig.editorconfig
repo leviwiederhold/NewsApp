@@ -1,0 +1,67 @@
+is_global = true
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = true
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.TargetFramework = net8.0-android
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = NewsApp
+build_property.ProjectDir = /Users/leviwiederhold/Desktop/NewsApp/NewsApp/NewsApp/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[/Users/leviwiederhold/Desktop/NewsApp/NewsApp/NewsApp/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = NewsApp.App.xaml
+build_metadata.AdditionalFiles.TargetPath = App.xaml
+build_metadata.AdditionalFiles.RelativePath = App.xaml
+
+[/Users/leviwiederhold/Desktop/NewsApp/NewsApp/NewsApp/AppShell.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = NewsApp.AppShell.xaml
+build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
+build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
+
+[/Users/leviwiederhold/Desktop/NewsApp/NewsApp/NewsApp/MainPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = NewsApp.MainPage.xaml
+build_metadata.AdditionalFiles.TargetPath = MainPage.xaml
+build_metadata.AdditionalFiles.RelativePath = MainPage.xaml
+
+[/Users/leviwiederhold/Desktop/NewsApp/NewsApp/NewsApp/Pages/NewsDetailPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = NewsApp.Pages.NewsDetailPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages/NewsDetailPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages/NewsDetailPage.xaml
+
+[/Users/leviwiederhold/Desktop/NewsApp/NewsApp/NewsApp/Pages/NewsHomePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = NewsApp.Pages.NewsHomePage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages/NewsHomePage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages/NewsHomePage.xaml
+
+[/Users/leviwiederhold/Desktop/NewsApp/NewsApp/NewsApp/Pages/NewsListPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = NewsApp.Pages.NewsListPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages/NewsListPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages/NewsListPage.xaml
+
+[/Users/leviwiederhold/Desktop/NewsApp/NewsApp/NewsApp/Resources/Styles/Colors.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = NewsApp.Resources.Styles.Colors.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources/Styles/Colors.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources/Styles/Colors.xaml
+
+[/Users/leviwiederhold/Desktop/NewsApp/NewsApp/NewsApp/Resources/Styles/Styles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = NewsApp.Resources.Styles.Styles.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources/Styles/Styles.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources/Styles/Styles.xaml
